@@ -18,4 +18,4 @@ Un serveur pour l'authentification. Voir exemple :
 
 **=> Attention, la connexion se fait alors via des comptes Github**
 
-Une autre possibilité est de garder Netlify pour la génération du site statique et de déposer "régulièrement" le site buildé sur un autre hébergement.
+Une autre possibilité est de garder Netlify pour la génération du site statique et de déposer "régulièrement" le site buildé sur un autre hébergement. Il pourra alors continuer à intégrer son contenu avec ses identifiants actuels mais la mise à jour ne se fera pas instantanément sur le site.
